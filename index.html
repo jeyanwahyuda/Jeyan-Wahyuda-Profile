@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Jeyan Wahyuda</title>
+
+  <!-- Fonts: Clash Display + Syne -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS Scroll Animation -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Jeyan Wahyuda<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-i18n="nav_skills">Skills</a></li>
+        <li><a href="#certifications" class="nav-link" data-i18n="nav_certs">Certifications</a></li>
+        <li><a href="#projects" class="nav-link" data-i18n="nav_projects">Projects</a></li>
+      </ul>
+
+      <!-- Controls -->
+      <div class="nav-controls">
+        <!-- Language Switch -->
+        <div class="lang-switch" id="langSwitch" title="Switch Language">
+          <span class="lang-option active" id="lang-id">ID</span>
+          <span class="lang-divider">|</span>
+          <span class="lang-option" id="lang-en">EN</span>
+        </div>
+
+        <!-- Dark Mode Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO / HOME ========== -->
+  <section class="hero" id="home">
+    <!-- Decorative background blobs -->
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting" data-aos="fade-up" data-aos-delay="50" data-i18n="hero_greeting">Hi, I'm</p>
+        <h1 class="hero-name" data-aos="fade-up" data-aos-delay="150">
+          Jeyan<br /><span class="accent">Wahyuda</span>
+        </h1>
+        <p class="hero-title" data-aos="fade-up" data-aos-delay="250">
+          <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-desc" data-aos="fade-up" data-aos-delay="350" data-i18n="hero_desc">
+          Passionate about crafting elegant digital experiences with clean code and thoughtful design.
+        </p>
+        <div class="hero-cta" data-aos="fade-up" data-aos-delay="450">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero_cta_projects">View Projects</a>
+          <a href="#about" class="btn btn-ghost" data-i18n="hero_cta_about">About Me</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-aos="fade-left" data-aos-delay="300">
+        <div class="profile-frame">
+          <div class="profile-img-wrapper">
+            <!-- Replace src with your actual photo -->
+            <img src="assets/images/profile.jpg" alt="Profile Photo" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="profile-placeholder">
+              <i class="fa-solid fa-user"></i>
+            </div>
+          </div>
+          <div class="profile-badge">
+            <i class="fa-solid fa-circle-check"></i>
+            <span data-i18n="hero_badge">Open to Work</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="600">
+      <div class="scroll-line"></div>
+      <span data-i18n="scroll_down">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ME ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag" data-i18n="about_tag">Who I Am</span>
+        <h2 class="section-title" data-i18n="about_title">About Me</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Photo column -->
+        <div class="about-photo-col" data-aos="fade-right" data-aos-delay="100">
+          <div class="about-photo-frame">
+            <img src="assets/images/profile.jpg" alt="About Photo" class="about-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <!-- <div class="about-photo-placeholder">
+              <i class="fa-solid fa-user"></i>
+            </div> -->
+            <div class="about-photo-deco"></div>
+          </div>
+        </div>
+
+        <!-- Info column -->
+        <div class="about-info-col" data-aos="fade-left" data-aos-delay="200">
+          <p class="about-desc" data-i18n="about_desc">
+            Saya adalah mahasiswa Teknik Perangkat Lunak yang antusias dalam membangun
+            aplikasi web yang bersih, efisien, dan berpusat pada pengguna. Saya percaya
+            bahwa kode yang baik adalah kode yang mudah dibaca dan dipelihara.
+          </p>
+
+          <div class="about-details">
+            <div class="detail-item" data-aos="fade-up" data-aos-delay="100">
+              <div class="detail-icon"><i class="fa-solid fa-user"></i></div>
+              <div>
+                <span class="detail-label" data-i18n="detail_name_label">Name</span>
+                <span class="detail-value" data-i18n="detail_name">Putu Jeyan Wahyuda</span>
+              </div>
+            </div>
+            <div class="detail-item" data-aos="fade-up" data-aos-delay="150">
+              <div class="detail-icon"><i class="fa-solid fa-cake-candles"></i></div>
+              <div>
+                <span class="detail-label" data-i18n="detail_age_label">Age</span>
+                <span class="detail-value" data-i18n="detail_age">21 Years Old</span>
+              </div>
+            </div>
+            <div class="detail-item" data-aos="fade-up" data-aos-delay="200">
+              <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span class="detail-label" data-i18n="detail_loc_label">Location</span>
+                <span class="detail-value" data-i18n="detail_loc">Jakarta, Indonesia</span>
+              </div>
+            </div>
+            <div class="detail-item" data-aos="fade-up" data-aos-delay="250">
+              <div class="detail-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div>
+                <span class="detail-label" data-i18n="detail_edu_label">Education</span>
+                <span class="detail-value" data-i18n="detail_edu">S1 Software Engineering</span>
+              </div>
+            </div>
+            <div class="detail-item" data-aos="fade-up" data-aos-delay="300">
+              <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="detail-label" data-i18n="detail_email_label">Email</span>
+                <span class="detail-value">putujeyanwahyuda@gmail.com</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="btn btn-primary" download data-i18n="about_cv">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag" data-i18n="skills_tag">What I Know</span>
+        <h2 class="section-title" data-i18n="skills_title">Skills</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Technical Skills -->
+        <div class="skills-group" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="skills-group-title" data-i18n="skills_tech">Technical Skills</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name">HTML / CSS</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="75"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+            <!-- <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name">Golang</span>
+                <span class="skill-percent">50%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="50"></div>
+              </div>
+            </div> -->
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name">Python</span>
+                <span class="skill-percent">65%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="65"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-name">SQL / PostgreSQL</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills & Tools -->
+        <div class="skills-cards-col" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="skills-group-title" data-i18n="skills_tools">Tools & Soft Skills</h3>
+          <div class="skill-cards">
+            <div class="skill-card">
+              <i class="fa-brands fa-figma skill-card-icon"></i>
+              <span>Figma</span>
+            </div>
+            <div class="skill-card">
+              <i class="fa-brands fa-git-alt skill-card-icon"></i>
+              <span>Git / GitHub</span>
+            </div>
+            <div class="skill-card">
+              <i class="fa-brands fa-docker skill-card-icon"></i>
+              <span>Docker</span>
+            </div>
+            <div class="skill-card">
+              <i class="fa-solid fa-paintbrush skill-card-icon"></i>
+              <span data-i18n="skill_ui">UI Design</span>
+            </div>
+            <div class="skill-card">
+              <i class="fa-solid fa-lightbulb skill-card-icon"></i>
+              <span data-i18n="skill_problem">Problem Solving</span>
+            </div>
+            <div class="skill-card">
+              <i class="fa-solid fa-people-group skill-card-icon"></i>
+              <span data-i18n="skill_team">Teamwork</span>
+            </div>
+            <div class="skill-card">
+              <i class="fa-solid fa-comments skill-card-icon"></i>
+              <span data-i18n="skill_comm">Communication</span>
+            </div>
+            <div class="skill-card">
+              <i class="fa-solid fa-clock skill-card-icon"></i>
+              <span data-i18n="skill_time">Time Management</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag" data-i18n="certs_tag">Achievements</span>
+        <h2 class="section-title" data-i18n="certs_title">Certifications</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="certs-grid">
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="cert-icon"><i class="fa-brands fa-aws"></i></div>
+          <div class="cert-info">
+            <h4 class="cert-name">AWS Cloud Practitioner</h4>
+            <p class="cert-issuer">Amazon Web Services</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <a href="#" class="cert-btn" target="_blank" data-i18n="cert_view">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+          <div class="cert-info">
+            <h4 class="cert-name">Dicoding — Web Development</h4>
+            <p class="cert-issuer">Dicoding Indonesia</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <a href="#" class="cert-btn" target="_blank" data-i18n="cert_view">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+          <div class="cert-info">
+            <h4 class="cert-name">Google UX Design Certificate</h4>
+            <p class="cert-issuer">Google / Coursera</p>
+            <span class="cert-year">2023</span>
+          </div>
+          <a href="#" class="cert-btn" target="_blank" data-i18n="cert_view">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="cert-icon"><i class="fa-solid fa-database"></i></div>
+          <div class="cert-info">
+            <h4 class="cert-name">SQL for Data Science</h4>
+            <p class="cert-issuer">Coursera / UC Davis</p>
+            <span class="cert-year">2023</span>
+          </div>
+          <a href="#" class="cert-btn" target="_blank" data-i18n="cert_view">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="cert-icon"><i class="fa-brands fa-github"></i></div>
+          <div class="cert-info">
+            <h4 class="cert-name">GitHub Foundations</h4>
+            <p class="cert-issuer">GitHub</p>
+            <span class="cert-year">2024</span>
+          </div>
+          <a href="#" class="cert-btn" target="_blank" data-i18n="cert_view">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+
+        <div class="cert-card" data-aos="fade-up" data-aos-delay="350">
+          <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="cert-info">
+            <h4 class="cert-name">Cybersecurity Essentials</h4>
+            <p class="cert-issuer">Cisco Networking Academy</p>
+            <span class="cert-year">2023</span>
+          </div>
+          <a href="#" class="cert-btn" target="_blank" data-i18n="cert_view">View Credential <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag" data-i18n="projects_tag">My Work</span>
+        <h2 class="section-title" data-i18n="projects_title">Projects</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img-wrapper">
+            <div class="project-img-placeholder">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj1_title">E-Commerce Platform</h3>
+            <p class="project-desc" data-i18n="proj1_desc">Platform belanja online full-stack dengan fitur keranjang, checkout, dan dashboard admin yang responsif.</p>
+            <div class="project-tags">
+              <span class="tag">Go</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Vanilla JS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="project-img-wrapper">
+            <div class="project-img-placeholder" style="--ph-hue: 250deg;">
+              <i class="fa-solid fa-list-check"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj2_title">Task Manager App</h3>
+            <p class="project-desc" data-i18n="proj2_desc">Aplikasi manajemen tugas dengan drag-and-drop, label, deadline, dan notifikasi real-time.</p>
+            <div class="project-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">CSS</span>
+              <span class="tag">LocalStorage</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img-wrapper">
+            <div class="project-img-placeholder" style="--ph-hue: 200deg;">
+              <i class="fa-solid fa-cloud-sun-rain"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj3_title">Weather Dashboard</h3>
+            <p class="project-desc" data-i18n="proj3_desc">Dashboard cuaca interaktif yang menampilkan prakiraan 7 hari dengan data dari OpenWeatherMap API.</p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">REST API</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="project-img-wrapper">
+            <div class="project-img-placeholder" style="--ph-hue: 170deg;">
+              <i class="fa-solid fa-comments"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj4_title">Real-time Chat App</h3>
+            <p class="project-desc" data-i18n="proj4_desc">Aplikasi chat real-time dengan autentikasi, kamar obrolan, dan pemberitahuan pesan baru.</p>
+            <div class="project-tags">
+              <span class="tag">Go</span>
+              <span class="tag">WebSocket</span>
+              <span class="tag">Redis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-img-wrapper">
+            <div class="project-img-placeholder" style="--ph-hue: 320deg;">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj5_title">Finance Tracker</h3>
+            <p class="project-desc" data-i18n="proj5_desc">Aplikasi pelacak keuangan pribadi dengan visualisasi chart, kategori pengeluaran, dan ekspor data CSV.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Chart.js</span>
+              <span class="tag">SQLite</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="350">
+          <div class="project-img-wrapper">
+            <div class="project-img-placeholder" style="--ph-hue: 60deg;">
+              <i class="fa-solid fa-pen-nib"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="#" class="overlay-btn" target="_blank"><i class="fa-solid fa-up-right-from-square"></i> Demo</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title" data-i18n="proj6_title">Blog CMS</h3>
+            <p class="project-desc" data-i18n="proj6_desc">Content management system untuk blog dengan editor markdown, manajemen tags, dan sistem komentar.</p>
+            <div class="project-tags">
+              <span class="tag">Go</span>
+              <span class="tag">HTMX</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-copy" data-i18n="footer_copy">© 2025 Jeyan Wahyuda. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/" target="_blank" class="social-link" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" class="social-link" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:hello@namakamu.dev" class="social-link" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
